@@ -15,7 +15,9 @@ bool saveToFile(const SaveData& data, const std::string& filename) {
         << data.harvestedLastYear << " "
         << data.harvestPerAcre << " "
         << data.ratsAteLastYear << " "
-        << data.landPrice << "\n";
+        << data.landPrice << " "
+        << data.allocatedFood << " "
+        << data.totalDeathPercent << "\n";
 
     return true;
 }
@@ -35,7 +37,9 @@ bool loadFromFile(SaveData& data, const std::string& filename) {
        >> data.harvestedLastYear
        >> data.harvestPerAcre
        >> data.ratsAteLastYear
-       >> data.landPrice;
+       >> data.landPrice
+       >> data.allocatedFood
+       >> data.totalDeathPercent;
 
     return true;
 }

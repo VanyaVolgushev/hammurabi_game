@@ -15,6 +15,9 @@ struct SaveData {
     int harvestPerAcre = 0;
     int ratsAteLastYear = 0;
     int landPrice = 0;
+
+    int allocatedFood = 0; 
+    double totalDeathPercent = 0;
 };
 
 bool saveToFile(const SaveData& data, const std::string& filename);
